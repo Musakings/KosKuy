@@ -2,6 +2,12 @@
 
 Platform marketplace kos & barang bekas (thrift) mahasiswa. Fitur utama: katalog kos & thrift, booking kos, jual-beli barang bekas, chat realtime (Student ↔ Owner/Seller), pembayaran manual (Transfer Bank / COD), serta dashboard monitoring kos untuk owner.
 
+## Live Demo & Repository Terkait
+- **Live Web (Wasmer):** [https://koskuy.wasmer.app](https://koskuy.wasmer.app)
+- **API Base URL:** `https://koskuy.wasmer.app/api/v1`
+- **Aplikasi Mobile (Flutter):** [Musakings/KosKuy-Mobile](https://github.com/Musakings/KosKuy-Mobile)
+- **Download APK (v1.0.0):** [GitHub Releases](https://github.com/Musakings/KosKuy-Mobile/releases/latest)
+
 ## Tech Stack
 - Laravel 11 (PHP 8.4+)
 - FilamentPHP v5 (Admin Panel)
@@ -46,7 +52,7 @@ Platform marketplace kos & barang bekas (thrift) mahasiswa. Fitur utama: katalog
    php artisan reverb:start
    php artisan queue:work
    ```
-6. Akses http://127.0.0.1:8000
+6. Akses `http://127.0.0.1:8000`
 
 ## Akses
 - **Web publik:** `/`
@@ -109,6 +115,8 @@ Platform marketplace kos & barang bekas (thrift) mahasiswa. Fitur utama: katalog
 3. **Standar:** Ikuti PSR-12 untuk style coding dan berikan comment jika ada logic kompleks.
 4. **QA:** Jalankan `composer qa` (test, smoke, audit, links, copy, icons) dan `npm run build` sebelum hand-off.
 
-## Tim
-- Backend Repository: github.com/ASN-Lab/KosKuy
-- Mobile Repository: github.com/ASN-Lab/koskuy_mobile
+## Repository
+- **Backend & Web (Portfolio):** [Musakings/KosKuy](https://github.com/Musakings/KosKuy)
+- **Mobile Flutter (Portfolio):** [Musakings/KosKuy-Mobile](https://github.com/Musakings/KosKuy-Mobile)
+- **Tim Asli (Backend):** [ASN-Lab/KosKuy](https://github.com/ASN-Lab/KosKuy)
+- **Tim Asli (Mobile):** [ASN-Lab/koskuy_mobile](https://github.com/ASN-Lab/koskuy_mobile)
